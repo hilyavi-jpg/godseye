@@ -448,7 +448,7 @@ export default function Globe() {
         // Crisp spy-satellite lighting & atmosphere (never let the globe sink into dark pitch-black murkiness)
         viewer.scene.backgroundColor = Cesium.Color.fromCssColorString('#0a0a0f');
         if (viewer.scene.skyBox && typeof viewer.scene.skyBox === 'object') {
-            viewer.scene.skyBox.show = false;
+            viewer.scene.skyBox.show = true;
         }
         if (viewer.scene.globe) {
             viewer.scene.globe.showGroundAtmosphere = true;
